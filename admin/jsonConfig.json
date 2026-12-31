@@ -1,0 +1,344 @@
+{
+    "i18n": true,
+    "type": "tabs",
+    "items": {
+        "_meters": {
+            "type": "panel",
+            "label": "tab_meters",
+            "items": {
+                "_metersInfo": {
+                    "type": "staticText",
+                    "text": "meters_info",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
+                },
+                "sources": {
+                    "type": "table",
+                    "label": "sources_table",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12,
+                    "useCardFor": [
+                        "xs",
+                        "sm"
+                    ],
+                    "titleAttribute": "name",
+                    "items": [
+                        {
+                            "type": "checkbox",
+                            "attr": "enabled",
+                            "title": "col_enabled",
+                            "width": "8%",
+                            "default": true
+                        },
+                        {
+                            "type": "text",
+                            "attr": "name",
+                            "title": "col_name",
+                            "width": "20%",
+                            "default": ""
+                        },
+                        {
+                            "type": "objectId",
+                            "attr": "oid",
+                            "title": "col_state",
+                            "width": "35%",
+                            "default": "",
+                            "types": [
+                                "state"
+                            ],
+                            "showValue": true,
+                            "digits": 1
+                        },
+                        {
+                            "type": "select",
+                            "attr": "kind",
+                            "title": "col_kind",
+                            "width": "22%",
+                            "default": "grid",
+                            "options": [
+                                {
+                                    "label": "kind_grid",
+                                    "value": "grid"
+                                },
+                                {
+                                    "label": "kind_consumption",
+                                    "value": "consumption"
+                                },
+                                {
+                                    "label": "kind_gridExport",
+                                    "value": "gridExport"
+                                },
+                                {
+                                    "label": "kind_production",
+                                    "value": "production"
+                                },
+                                {
+                                    "label": "kind_batteryDischarge",
+                                    "value": "batteryDischarge"
+                                },
+                                {
+                                    "label": "kind_batteryCharge",
+                                    "value": "batteryCharge"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "select",
+                            "attr": "phase",
+                            "title": "col_phase",
+                            "width": "15%",
+                            "default": "total",
+                            "options": [
+                                {
+                                    "label": "phase_total",
+                                    "value": "total"
+                                },
+                                {
+                                    "label": "L1",
+                                    "value": "L1",
+                                    "noTranslation": true
+                                },
+                                {
+                                    "label": "L2",
+                                    "value": "L2",
+                                    "noTranslation": true
+                                },
+                                {
+                                    "label": "L3",
+                                    "value": "L3",
+                                    "noTranslation": true
+                                }
+                            ],
+                            "noTranslation": false
+                        }
+                    ]
+                },
+                "_meteredInfo": {
+                    "type": "staticText",
+                    "text": "metered_info",
+                    "newLine": true,
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
+                },
+                "metered": {
+                    "type": "table",
+                    "label": "metered_table",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12,
+                    "useCardFor": [
+                        "xs",
+                        "sm"
+                    ],
+                    "titleAttribute": "name",
+                    "items": [
+                        {
+                            "type": "checkbox",
+                            "attr": "enabled",
+                            "title": "col_enabled",
+                            "width": "8%",
+                            "default": true
+                        },
+                        {
+                            "type": "text",
+                            "attr": "name",
+                            "title": "col_name",
+                            "width": "20%",
+                            "default": ""
+                        },
+                        {
+                            "type": "objectId",
+                            "attr": "oid",
+                            "title": "col_state",
+                            "width": "35%",
+                            "default": "",
+                            "types": [
+                                "state"
+                            ],
+                            "showValue": true,
+                            "digits": 1
+                        },
+                        {
+                            "type": "select",
+                            "attr": "phase",
+                            "title": "col_phase",
+                            "width": "15%",
+                            "default": "total",
+                            "options": [
+                                {
+                                    "label": "phase_total",
+                                    "value": "total"
+                                },
+                                {
+                                    "label": "L1",
+                                    "value": "L1",
+                                    "noTranslation": true
+                                },
+                                {
+                                    "label": "L2",
+                                    "value": "L2",
+                                    "noTranslation": true
+                                },
+                                {
+                                    "label": "L3",
+                                    "value": "L3",
+                                    "noTranslation": true
+                                }
+                            ],
+                            "noTranslation": false
+                        }
+                    ]
+                }
+            }
+        },
+        "_detection": {
+            "type": "panel",
+            "label": "tab_detection",
+            "items": {
+                "_detectionInfo": {
+                    "type": "staticText",
+                    "text": "detection_info",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
+                },
+                "minStep": {
+                    "type": "number",
+                    "label": "minStep",
+                    "min": 20,
+                    "max": 2000,
+                    "unit": "W",
+                    "help": "minStep_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4,
+                    "newLine": true
+                },
+                "settleTime": {
+                    "type": "number",
+                    "label": "settleTime",
+                    "min": 1,
+                    "max": 60,
+                    "unit": "s",
+                    "help": "settleTime_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "tolerance": {
+                    "type": "number",
+                    "label": "tolerance",
+                    "min": 5,
+                    "max": 30,
+                    "unit": "%",
+                    "help": "tolerance_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "minRunTime": {
+                    "type": "number",
+                    "label": "minRunTime",
+                    "min": 2,
+                    "max": 600,
+                    "unit": "s",
+                    "help": "minRunTime_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "maxRunTime": {
+                    "type": "number",
+                    "label": "maxRunTime",
+                    "min": 1,
+                    "max": 168,
+                    "unit": "h",
+                    "help": "maxRunTime_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "sampleInterval": {
+                    "type": "number",
+                    "label": "sampleInterval",
+                    "min": 1,
+                    "max": 10,
+                    "unit": "s",
+                    "help": "sampleInterval_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                }
+            }
+        },
+        "_learning": {
+            "type": "panel",
+            "label": "tab_learning",
+            "items": {
+                "minRuns": {
+                    "type": "number",
+                    "label": "minRuns",
+                    "min": 2,
+                    "max": 50,
+                    "help": "minRuns_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "retentionDays": {
+                    "type": "number",
+                    "label": "retentionDays",
+                    "min": 7,
+                    "max": 365,
+                    "unit": "d",
+                    "help": "retentionDays_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                },
+                "historyInstance": {
+                    "type": "instance",
+                    "adapter": "_dataSources",
+                    "label": "historyInstance",
+                    "help": "historyInstance_help",
+                    "allowDeactivate": true,
+                    "newLine": true,
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 4,
+                    "xl": 4
+                }
+            }
+        }
+    }
+}

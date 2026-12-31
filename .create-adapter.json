@@ -1,0 +1,49 @@
+{
+    "cli": true,
+    "target": "directory",
+    "adapterName": "powerprint",
+    "description": "Recognizes single consumers in the total power of the house and estimates their energy, without a meter for each device",
+    "authorName": "bluefox",
+    "authorGithub": "ioBroker",
+    "authorEmail": "dogafox@gmail.com",
+    "gitRemoteProtocol": "HTTPS",
+    "dependabot": "yes",
+    "license": "MIT License",
+    "releaseScript": "yes",
+    "gitCommit": "no",
+    "defaultBranch": "main",
+    "startMode": "daemon",
+    "features": [
+        "adapter"
+    ],
+    "connectionIndicator": "yes",
+    "type": "energy",
+    "connectionType": "local",
+    "dataSource": "push",
+    "keywords": [
+        "energy",
+        "power",
+        "nilm",
+        "consumption",
+        "smart meter"
+    ],
+    "adminFeatures": [
+        "tab"
+    ],
+    "adminUi": "json",
+    "tabReact": "yes",
+    "eslintConfig": "official",
+    "language": "TypeScript",
+    "title": "Power fingerprints",
+    "tools": [
+        "ESLint",
+        "type checking"
+    ],
+    "indentation": "Space (4)",
+    "quotes": "single",
+    "creatorVersion": "4.3.0",
+    "contributors": [],
+    "expert": "no",
+    "devServer": "no",
+    "nodeVersion": "22"
+}
