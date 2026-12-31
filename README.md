@@ -21,7 +21,7 @@ All values of the recognized devices are **estimates**. They show well where the
 ### What you need
 
 - A state with the power of the house in W or kW, e.g. from a smart meter reader, an energy meter in the distribution box or an inverter.
-- The values must be confirmed (`ack` = `true`), as adapters do it. Unconfirmed values count only for states in `0_userdata`, `javascript` and `alias`.
+- The values must come from the adapter of the meter. Values that others write to its state with `ack` = `false` are commands and are ignored. In states in `0_userdata`, `javascript` and `alias` every value counts.
 - The meter should deliver a value every 10 seconds or faster. With slower meters, short runs like those of a kettle are missed. If a value comes only every minute or less often, the recognition is hardly possible.
 
 ### Configuration

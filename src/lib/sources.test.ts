@@ -39,10 +39,13 @@ describe('sources', () => {
     });
 
     it('takes unconfirmed values only from states without an adapter that confirms them', () => {
-        assert.equal(isMeasured('shelly.0.meter.power', true), true);
-        assert.equal(isMeasured('shelly.0.meter.power', false), false);
-        assert.equal(isMeasured('0_userdata.0.power', false), true);
-        assert.equal(isMeasured('alias.0.power', false), true);
-        assert.equal(isMeasured('javascript.0.power', false), true);
+        const from = 'system.adapter.javascript.0';
+        assert.equal(isMeasured('shelly.0.meter.power', { ack: true, from }), true);
+        assert.equal(isMeasured('shelly.0.meter.power', { ack: false, from }), false);
+        assert.equal(isMeasured('shelly.0.meter.power', { ack: false, from: 'system.adapter.shelly.1' }), false);
+        assert.equal(isMeasured('shelly.0.meter.power', { ack: false, from: 'system.adapter.shelly.0' }), true);
+        for (const id of ['0_userdata.0.power', 'alias.0.power', 'javascript.1.power']) {
+            assert.equal(isMeasured(id, { ack: false, from }), true, id);
+        }
     });
 });

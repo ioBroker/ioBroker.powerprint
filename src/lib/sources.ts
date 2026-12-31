@@ -100,12 +100,14 @@ export function buildCircuits(
 }
 
 /**
- * Tells a value from a command. A value with ack=false is a command to an adapter and was not measured. Scripts often
- * write their own states without ack, and nobody would confirm them, so these values count too
+ * Tells a value from a command. A value with ack=false is a command to an adapter and was not measured, unless the
+ * adapter wrote it to its own state. Scripts often write their states without ack, and nobody would confirm them, so
+ * these values count too
  *
  * @param id ID of the state
- * @param ack Whether the value is confirmed
+ * @param state Its value
  */
-export function isMeasured(id: string, ack: boolean): boolean {
-    return ack || /^(0_userdata|javascript|alias)\./.test(id);
+export function isMeasured(id: string, state: Pick<ioBroker.State, 'ack' | 'from'>): boolean {
+    const owner = `system.adapter.${id.split('.', 2).join('.')}`;
+    return state.ack || state.from === owner || /^(0_userdata|javascript|alias)\./.test(id);
 }

@@ -193,7 +193,7 @@ class Powerprint extends Adapter {
     }
 
     private takeOver(id: string, state: ioBroker.State): void {
-        if (state.val === null || state.val === '' || !isMeasured(id, state.ack)) {
+        if (state.val === null || state.val === '' || !isMeasured(id, state)) {
             return;
         }
         this.circuits.forEach(circuit => circuit.setValue(id, Number(state.val), state.ts));
@@ -461,8 +461,8 @@ class Powerprint extends Adapter {
         teaching.state = 'evaluating';
         this.clearTimeout(this.teachingTimer);
         // The end of the run is known only after the power was steady for some time
-        const wait = Math.max(0, ...this.circuits.map(circuit => circuit.detector.settleMs)) * 1.5 + 5000;
-        this.teachingTimer = this.setTimeout(() => this.run(this.evaluateTeaching(teaching)), wait);
+        const evaluateAfter = Math.max(0, ...this.circuits.map(circuit => circuit.detector.settleMs)) * 1.5 + 5000;
+        this.teachingTimer = this.setTimeout(() => this.run(this.evaluateTeaching(teaching)), evaluateAfter);
         await this.setState('teaching.active', false, true);
         await this.setState('teaching.result', 'evaluating', true);
     }
