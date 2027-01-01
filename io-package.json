@@ -1,511 +1,511 @@
 {
-    "common": {
-        "name": "powerprint",
-        "version": "0.0.1",
-        "news": {
-            "0.0.1": {
-                "en": "initial release",
-                "de": "Erstveröffentlichung",
-                "ru": "Начальная версия",
-                "pt": "lançamento inicial",
-                "nl": "Eerste uitgave",
-                "fr": "Première version",
-                "it": "Versione iniziale",
-                "es": "Versión inicial",
-                "pl": "Pierwsze wydanie",
-                "uk": "Початкова версія",
-                "zh-cn": "首次出版"
-            }
-        },
-        "titleLang": {
-            "en": "PowerPrint: consumer recognition",
-            "de": "PowerPrint: Verbraucher-Erkennung",
-            "ru": "PowerPrint: распознавание потребителей",
-            "pt": "PowerPrint: reconhecimento de consumidores",
-            "nl": "PowerPrint: herkenning van verbruikers",
-            "fr": "PowerPrint : reconnaissance des appareils",
-            "it": "PowerPrint: riconoscimento dei consumatori",
-            "es": "PowerPrint: reconocimiento de consumidores",
-            "pl": "PowerPrint: rozpoznawanie odbiorników",
-            "uk": "PowerPrint: розпізнавання споживачів",
-            "zh-cn": "PowerPrint：用电设备识别"
-        },
-        "desc": {
-            "en": "Recognizes single consumers in the total power of the house and estimates their energy, without a meter for each device",
-            "de": "Erkennt einzelne Verbraucher in der Gesamtleistung des Hauses und schätzt deren Energie, ohne Zähler für jedes Gerät",
-            "ru": "Распознаёт отдельных потребителей в общей мощности дома и оценивает их энергию без счётчика на каждом устройстве",
-            "pt": "Reconhece consumidores individuais na potência total da casa e estima a sua energia, sem um medidor para cada aparelho",
-            "nl": "Herkent afzonderlijke verbruikers in het totale vermogen van het huis en schat hun energie, zonder meter per apparaat",
-            "fr": "Reconnaît les appareils dans la puissance totale de la maison et estime leur énergie, sans compteur pour chaque appareil",
-            "it": "Riconosce i singoli consumatori nella potenza totale della casa e ne stima l'energia, senza un contatore per ogni dispositivo",
-            "es": "Reconoce consumidores individuales en la potencia total de la casa y estima su energía, sin un medidor para cada aparato",
-            "pl": "Rozpoznaje poszczególne odbiorniki w całkowitej mocy domu i szacuje ich energię, bez licznika dla każdego urządzenia",
-            "uk": "Розпізнає окремих споживачів у загальній потужності будинку й оцінює їхню енергію без лічильника на кожному пристрої",
-            "zh-cn": "从全屋总功率中识别各个用电设备并估算其电量，无需为每台设备安装电表"
-        },
-        "authors": [
-            "bluefox <dogafox@gmail.com>"
-        ],
-        "keywords": [
-            "energy",
-            "power",
-            "nilm",
-            "consumption",
-            "smart meter"
-        ],
-        "licenseInformation": {
-            "type": "free",
-            "license": "MIT"
-        },
-        "platform": "Javascript/Node.js",
-        "icon": "powerprint.png",
-        "enabled": true,
-        "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.powerprint/main/admin/powerprint.png",
-        "readme": "https://github.com/ioBroker/ioBroker.powerprint/blob/main/README.md",
-        "loglevel": "info",
-        "tier": 3,
-        "nogit": true,
-        "mode": "daemon",
-        "type": "energy",
-        "compact": true,
-        "connectionType": "local",
-        "dataSource": "push",
-        "adminUI": {
-            "config": "json",
-            "tab": "materialize"
-        },
-        "adminTab": {
-            "singleton": false,
-            "name": {
-                "en": "PowerPrint",
-                "de": "PowerPrint",
-                "ru": "PowerPrint",
-                "pt": "PowerPrint",
-                "nl": "PowerPrint",
-                "fr": "PowerPrint",
-                "it": "PowerPrint",
-                "es": "PowerPrint",
-                "pl": "PowerPrint",
-                "uk": "PowerPrint",
-                "zh-cn": "PowerPrint"
-            },
-            "link": ""
-        },
-        "eraseOnUpload": true,
-        "dependencies": [
-            {
-                "js-controller": ">=6.0.11"
-            }
-        ],
-        "globalDependencies": [
-            {
-                "admin": ">=7.6.20"
-            }
-        ],
-        "supportedMessages": {
-            "custom": true,
-            "help": true,
-            "health": true,
-            "stateUsages": true
-        },
-        "messagebox": true,
-        "dataFolder": "powerprint.%INSTANCE%"
+  "common": {
+    "name": "powerprint",
+    "version": "0.1.0",
+    "news": {
+      "0.1.0": {
+        "en": "initial release",
+        "de": "Erstveröffentlichung",
+        "ru": "Начальная версия",
+        "pt": "lançamento inicial",
+        "nl": "Eerste uitgave",
+        "fr": "Première version",
+        "it": "Versione iniziale",
+        "es": "Versión inicial",
+        "pl": "Pierwsze wydanie",
+        "uk": "Початкова версія",
+        "zh-cn": "首次出版"
+      }
     },
-    "native": {
-        "sources": [],
-        "metered": [],
-        "minStep": 50,
-        "settleTime": 4,
-        "tolerance": 15,
-        "minRunTime": 8,
-        "maxRunTime": 24,
-        "minRuns": 4,
-        "retentionDays": 60,
-        "sampleInterval": 2,
-        "historyInstance": ""
+    "titleLang": {
+      "en": "PowerPrint: consumer recognition",
+      "de": "PowerPrint: Verbraucher-Erkennung",
+      "ru": "PowerPrint: распознавание потребителей",
+      "pt": "PowerPrint: reconhecimento de consumidores",
+      "nl": "PowerPrint: herkenning van verbruikers",
+      "fr": "PowerPrint : reconnaissance des appareils",
+      "it": "PowerPrint: riconoscimento dei consumatori",
+      "es": "PowerPrint: reconocimiento de consumidores",
+      "pl": "PowerPrint: rozpoznawanie odbiorników",
+      "uk": "PowerPrint: розпізнавання споживачів",
+      "zh-cn": "PowerPrint：用电设备识别"
     },
-    "objects": [],
-    "instanceObjects": [
-        {
-            "_id": "info",
-            "type": "channel",
-            "common": {
-                "name": {
-                    "en": "Information",
-                    "de": "Information",
-                    "ru": "Информация",
-                    "pt": "Informação",
-                    "nl": "Informatie",
-                    "fr": "Information",
-                    "it": "Informazioni",
-                    "es": "Información",
-                    "pl": "Informacje",
-                    "uk": "Інформація",
-                    "zh-cn": "信息"
-                }
-            },
-            "native": {}
-        },
-        {
-            "_id": "info.connection",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Main meter delivers values",
-                    "de": "Hauptzähler liefert Werte",
-                    "ru": "Главный счётчик передаёт значения",
-                    "pt": "O medidor principal fornece valores",
-                    "nl": "Hoofdmeter levert waarden",
-                    "fr": "Le compteur principal fournit des valeurs",
-                    "it": "Il contatore principale fornisce valori",
-                    "es": "El medidor principal entrega valores",
-                    "pl": "Licznik główny dostarcza wartości",
-                    "uk": "Головний лічильник передає значення",
-                    "zh-cn": "主电表正在提供数据"
-                },
-                "type": "boolean",
-                "role": "indicator.connected",
-                "read": true,
-                "write": false,
-                "def": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "info.updateInterval",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Time between two values of the main meter",
-                    "de": "Zeit zwischen zwei Werten des Hauptzählers",
-                    "ru": "Время между двумя значениями главного счётчика",
-                    "pt": "Tempo entre dois valores do medidor principal",
-                    "nl": "Tijd tussen twee waarden van de hoofdmeter",
-                    "fr": "Temps entre deux valeurs du compteur principal",
-                    "it": "Tempo tra due valori del contatore principale",
-                    "es": "Tiempo entre dos valores del medidor principal",
-                    "pl": "Czas między dwiema wartościami licznika głównego",
-                    "uk": "Час між двома значеннями головного лічильника",
-                    "zh-cn": "主电表两次数值之间的时间"
-                },
-                "type": "number",
-                "role": "value.interval",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "s"
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary",
-            "type": "channel",
-            "common": {
-                "name": {
-                    "en": "Power of the house",
-                    "de": "Leistung des Hauses",
-                    "ru": "Мощность дома",
-                    "pt": "Potência da casa",
-                    "nl": "Vermogen van het huis",
-                    "fr": "Puissance de la maison",
-                    "it": "Potenza della casa",
-                    "es": "Potencia de la casa",
-                    "pl": "Moc domu",
-                    "uk": "Потужність будинку",
-                    "zh-cn": "全屋功率"
-                }
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary.power",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Whole house",
-                    "de": "Ganzes Haus",
-                    "ru": "Весь дом",
-                    "pt": "Casa inteira",
-                    "nl": "Hele huis",
-                    "fr": "Maison entière",
-                    "it": "Tutta la casa",
-                    "es": "Toda la casa",
-                    "pl": "Cały dom",
-                    "uk": "Увесь будинок",
-                    "zh-cn": "整个房屋"
-                },
-                "type": "number",
-                "role": "value.power.consumed",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "W"
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary.metered",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Consumers with their own meter",
-                    "de": "Verbraucher mit eigenem Zähler",
-                    "ru": "Потребители с собственным счётчиком",
-                    "pt": "Consumidores com medidor próprio",
-                    "nl": "Verbruikers met eigen meter",
-                    "fr": "Appareils avec leur propre compteur",
-                    "it": "Consumatori con contatore proprio",
-                    "es": "Consumidores con medidor propio",
-                    "pl": "Odbiorniki z własnym licznikiem",
-                    "uk": "Споживачі з власним лічильником",
-                    "zh-cn": "自带电表的用电设备"
-                },
-                "type": "number",
-                "role": "value.power.consumed",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "W"
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary.recognized",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Recognized devices (estimated)",
-                    "de": "Erkannte Geräte (geschätzt)",
-                    "ru": "Распознанные устройства (оценка)",
-                    "pt": "Aparelhos reconhecidos (estimativa)",
-                    "nl": "Herkende apparaten (geschat)",
-                    "fr": "Appareils reconnus (estimation)",
-                    "it": "Dispositivi riconosciuti (stima)",
-                    "es": "Aparatos reconocidos (estimado)",
-                    "pl": "Rozpoznane urządzenia (szacunek)",
-                    "uk": "Розпізнані пристрої (оцінка)",
-                    "zh-cn": "已识别的设备（估算）"
-                },
-                "type": "number",
-                "role": "value.power.consumed",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "W"
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary.baseload",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Base load of the last 24 hours",
-                    "de": "Grundlast der letzten 24 Stunden",
-                    "ru": "Базовая нагрузка за последние 24 часа",
-                    "pt": "Carga de base das últimas 24 horas",
-                    "nl": "Basislast van de laatste 24 uur",
-                    "fr": "Charge de base des dernières 24 heures",
-                    "it": "Carico di base delle ultime 24 ore",
-                    "es": "Carga base de las últimas 24 horas",
-                    "pl": "Obciążenie podstawowe z ostatnich 24 godzin",
-                    "uk": "Базове навантаження за останні 24 години",
-                    "zh-cn": "最近 24 小时的基础负荷"
-                },
-                "type": "number",
-                "role": "value.power.consumed",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "W"
-            },
-            "native": {}
-        },
-        {
-            "_id": "summary.unexplained",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Unexplained power",
-                    "de": "Nicht zugeordnete Leistung",
-                    "ru": "Нераспределённая мощность",
-                    "pt": "Potência não atribuída",
-                    "nl": "Niet toegewezen vermogen",
-                    "fr": "Puissance non attribuée",
-                    "it": "Potenza non attribuita",
-                    "es": "Potencia sin asignar",
-                    "pl": "Moc nieprzypisana",
-                    "uk": "Нерозподілена потужність",
-                    "zh-cn": "未归属的功率"
-                },
-                "type": "number",
-                "role": "value.power.consumed",
-                "read": true,
-                "write": false,
-                "def": 0,
-                "unit": "W"
-            },
-            "native": {}
-        },
-        {
-            "_id": "learning",
-            "type": "channel",
-            "common": {
-                "name": {
-                    "en": "Learning",
-                    "de": "Lernen",
-                    "ru": "Обучение",
-                    "pt": "Aprendizagem",
-                    "nl": "Leren",
-                    "fr": "Apprentissage",
-                    "it": "Apprendimento",
-                    "es": "Aprendizaje",
-                    "pl": "Uczenie",
-                    "uk": "Навчання",
-                    "zh-cn": "学习"
-                }
-            },
-            "native": {}
-        },
-        {
-            "_id": "learning.candidates",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Candidates waiting for a name",
-                    "de": "Kandidaten, die auf einen Namen warten",
-                    "ru": "Кандидаты, ожидающие имени",
-                    "pt": "Candidatos à espera de um nome",
-                    "nl": "Kandidaten die op een naam wachten",
-                    "fr": "Candidats en attente d'un nom",
-                    "it": "Candidati in attesa di un nome",
-                    "es": "Candidatos a la espera de un nombre",
-                    "pl": "Kandydaci czekający na nazwę",
-                    "uk": "Кандидати, що очікують на назву",
-                    "zh-cn": "等待命名的候选设备"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "teaching",
-            "type": "channel",
-            "common": {
-                "name": {
-                    "en": "Teaching",
-                    "de": "Anlernen",
-                    "ru": "Обучение устройству",
-                    "pt": "Ensinar",
-                    "nl": "Inleren",
-                    "fr": "Apprentissage dirigé",
-                    "it": "Addestramento",
-                    "es": "Enseñar",
-                    "pl": "Nauka urządzenia",
-                    "uk": "Навчання пристрою",
-                    "zh-cn": "示教"
-                }
-            },
-            "native": {}
-        },
-        {
-            "_id": "teaching.name",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Name of the consumer to teach",
-                    "de": "Name des Verbrauchers, der angelernt wird",
-                    "ru": "Имя обучаемого потребителя",
-                    "pt": "Nome do consumidor a ensinar",
-                    "nl": "Naam van de in te leren verbruiker",
-                    "fr": "Nom de l'appareil à apprendre",
-                    "it": "Nome del consumatore da insegnare",
-                    "es": "Nombre del consumidor a enseñar",
-                    "pl": "Nazwa uczonego odbiornika",
-                    "uk": "Назва споживача для навчання",
-                    "zh-cn": "要示教的用电设备名称"
-                },
-                "type": "string",
-                "role": "text",
-                "read": true,
-                "write": true,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "teaching.active",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Recording: start with true, stop with false",
-                    "de": "Aufnahme: Start mit true, Ende mit false",
-                    "ru": "Запись: true для начала, false для завершения",
-                    "pt": "Gravação: iniciar com true, terminar com false",
-                    "nl": "Opname: start met true, stop met false",
-                    "fr": "Enregistrement : true pour démarrer, false pour arrêter",
-                    "it": "Registrazione: avvio con true, fine con false",
-                    "es": "Grabación: iniciar con true, terminar con false",
-                    "pl": "Nagrywanie: start przez true, koniec przez false",
-                    "uk": "Запис: true для початку, false для завершення",
-                    "zh-cn": "记录：true 开始，false 停止"
-                },
-                "type": "boolean",
-                "role": "switch",
-                "read": true,
-                "write": true,
-                "def": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "teaching.result",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Result of teaching",
-                    "de": "Ergebnis des Anlernens",
-                    "ru": "Результат обучения",
-                    "pt": "Resultado do ensino",
-                    "nl": "Resultaat van het inleren",
-                    "fr": "Résultat de l'apprentissage",
-                    "it": "Risultato dell'addestramento",
-                    "es": "Resultado de la enseñanza",
-                    "pl": "Wynik nauki",
-                    "uk": "Результат навчання",
-                    "zh-cn": "示教结果"
-                },
-                "type": "string",
-                "role": "text",
-                "read": true,
-                "write": false,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "devices",
-            "type": "folder",
-            "common": {
-                "name": {
-                    "en": "Recognized devices",
-                    "de": "Erkannte Geräte",
-                    "ru": "Распознанные устройства",
-                    "pt": "Aparelhos reconhecidos",
-                    "nl": "Herkende apparaten",
-                    "fr": "Appareils reconnus",
-                    "it": "Dispositivi riconosciuti",
-                    "es": "Aparatos reconocidos",
-                    "pl": "Rozpoznane urządzenia",
-                    "uk": "Розпізнані пристрої",
-                    "zh-cn": "已识别的设备"
-                }
-            },
-            "native": {}
+    "desc": {
+      "en": "Recognizes single consumers in the total power of the house and estimates their energy, without a meter for each device",
+      "de": "Erkennt einzelne Verbraucher in der Gesamtleistung des Hauses und schätzt deren Energie, ohne Zähler für jedes Gerät",
+      "ru": "Распознаёт отдельных потребителей в общей мощности дома и оценивает их энергию без счётчика на каждом устройстве",
+      "pt": "Reconhece consumidores individuais na potência total da casa e estima a sua energia, sem um medidor para cada aparelho",
+      "nl": "Herkent afzonderlijke verbruikers in het totale vermogen van het huis en schat hun energie, zonder meter per apparaat",
+      "fr": "Reconnaît les appareils dans la puissance totale de la maison et estime leur énergie, sans compteur pour chaque appareil",
+      "it": "Riconosce i singoli consumatori nella potenza totale della casa e ne stima l'energia, senza un contatore per ogni dispositivo",
+      "es": "Reconoce consumidores individuales en la potencia total de la casa y estima su energía, sin un medidor para cada aparato",
+      "pl": "Rozpoznaje poszczególne odbiorniki w całkowitej mocy domu i szacuje ich energię, bez licznika dla każdego urządzenia",
+      "uk": "Розпізнає окремих споживачів у загальній потужності будинку й оцінює їхню енергію без лічильника на кожному пристрої",
+      "zh-cn": "从全屋总功率中识别各个用电设备并估算其电量，无需为每台设备安装电表"
+    },
+    "authors": [
+      "bluefox <dogafox@gmail.com>"
+    ],
+    "keywords": [
+      "energy",
+      "power",
+      "nilm",
+      "consumption",
+      "smart meter"
+    ],
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "powerprint.png",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.powerprint/main/admin/powerprint.png",
+    "readme": "https://github.com/ioBroker/ioBroker.powerprint/blob/main/README.md",
+    "loglevel": "info",
+    "tier": 3,
+    "nogit": true,
+    "mode": "daemon",
+    "type": "energy",
+    "compact": true,
+    "connectionType": "local",
+    "dataSource": "push",
+    "adminUI": {
+      "config": "json",
+      "tab": "materialize"
+    },
+    "adminTab": {
+      "singleton": false,
+      "name": {
+        "en": "PowerPrint",
+        "de": "PowerPrint",
+        "ru": "PowerPrint",
+        "pt": "PowerPrint",
+        "nl": "PowerPrint",
+        "fr": "PowerPrint",
+        "it": "PowerPrint",
+        "es": "PowerPrint",
+        "pl": "PowerPrint",
+        "uk": "PowerPrint",
+        "zh-cn": "PowerPrint"
+      },
+      "link": ""
+    },
+    "eraseOnUpload": true,
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.20"
+      }
+    ],
+    "supportedMessages": {
+      "custom": true,
+      "help": true,
+      "health": true,
+      "stateUsages": true
+    },
+    "messagebox": true,
+    "dataFolder": "powerprint.%INSTANCE%"
+  },
+  "native": {
+    "sources": [],
+    "metered": [],
+    "minStep": 50,
+    "settleTime": 4,
+    "tolerance": 15,
+    "minRunTime": 8,
+    "maxRunTime": 24,
+    "minRuns": 4,
+    "retentionDays": 60,
+    "sampleInterval": 2,
+    "historyInstance": ""
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Information",
+          "de": "Information",
+          "ru": "Информация",
+          "pt": "Informação",
+          "nl": "Informatie",
+          "fr": "Information",
+          "it": "Informazioni",
+          "es": "Información",
+          "pl": "Informacje",
+          "uk": "Інформація",
+          "zh-cn": "信息"
         }
-    ]
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Main meter delivers values",
+          "de": "Hauptzähler liefert Werte",
+          "ru": "Главный счётчик передаёт значения",
+          "pt": "O medidor principal fornece valores",
+          "nl": "Hoofdmeter levert waarden",
+          "fr": "Le compteur principal fournit des valeurs",
+          "it": "Il contatore principale fornisce valori",
+          "es": "El medidor principal entrega valores",
+          "pl": "Licznik główny dostarcza wartości",
+          "uk": "Головний лічильник передає значення",
+          "zh-cn": "主电表正在提供数据"
+        },
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.updateInterval",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Time between two values of the main meter",
+          "de": "Zeit zwischen zwei Werten des Hauptzählers",
+          "ru": "Время между двумя значениями главного счётчика",
+          "pt": "Tempo entre dois valores do medidor principal",
+          "nl": "Tijd tussen twee waarden van de hoofdmeter",
+          "fr": "Temps entre deux valeurs du compteur principal",
+          "it": "Tempo tra due valori del contatore principale",
+          "es": "Tiempo entre dos valores del medidor principal",
+          "pl": "Czas między dwiema wartościami licznika głównego",
+          "uk": "Час між двома значеннями головного лічильника",
+          "zh-cn": "主电表两次数值之间的时间"
+        },
+        "type": "number",
+        "role": "value.interval",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "s"
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Power of the house",
+          "de": "Leistung des Hauses",
+          "ru": "Мощность дома",
+          "pt": "Potência da casa",
+          "nl": "Vermogen van het huis",
+          "fr": "Puissance de la maison",
+          "it": "Potenza della casa",
+          "es": "Potencia de la casa",
+          "pl": "Moc domu",
+          "uk": "Потужність будинку",
+          "zh-cn": "全屋功率"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary.power",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Whole house",
+          "de": "Ganzes Haus",
+          "ru": "Весь дом",
+          "pt": "Casa inteira",
+          "nl": "Hele huis",
+          "fr": "Maison entière",
+          "it": "Tutta la casa",
+          "es": "Toda la casa",
+          "pl": "Cały dom",
+          "uk": "Увесь будинок",
+          "zh-cn": "整个房屋"
+        },
+        "type": "number",
+        "role": "value.power.consumed",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "W"
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary.metered",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Consumers with their own meter",
+          "de": "Verbraucher mit eigenem Zähler",
+          "ru": "Потребители с собственным счётчиком",
+          "pt": "Consumidores com medidor próprio",
+          "nl": "Verbruikers met eigen meter",
+          "fr": "Appareils avec leur propre compteur",
+          "it": "Consumatori con contatore proprio",
+          "es": "Consumidores con medidor propio",
+          "pl": "Odbiorniki z własnym licznikiem",
+          "uk": "Споживачі з власним лічильником",
+          "zh-cn": "自带电表的用电设备"
+        },
+        "type": "number",
+        "role": "value.power.consumed",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "W"
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary.recognized",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Recognized devices (estimated)",
+          "de": "Erkannte Geräte (geschätzt)",
+          "ru": "Распознанные устройства (оценка)",
+          "pt": "Aparelhos reconhecidos (estimativa)",
+          "nl": "Herkende apparaten (geschat)",
+          "fr": "Appareils reconnus (estimation)",
+          "it": "Dispositivi riconosciuti (stima)",
+          "es": "Aparatos reconocidos (estimado)",
+          "pl": "Rozpoznane urządzenia (szacunek)",
+          "uk": "Розпізнані пристрої (оцінка)",
+          "zh-cn": "已识别的设备（估算）"
+        },
+        "type": "number",
+        "role": "value.power.consumed",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "W"
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary.baseload",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Base load of the last 24 hours",
+          "de": "Grundlast der letzten 24 Stunden",
+          "ru": "Базовая нагрузка за последние 24 часа",
+          "pt": "Carga de base das últimas 24 horas",
+          "nl": "Basislast van de laatste 24 uur",
+          "fr": "Charge de base des dernières 24 heures",
+          "it": "Carico di base delle ultime 24 ore",
+          "es": "Carga base de las últimas 24 horas",
+          "pl": "Obciążenie podstawowe z ostatnich 24 godzin",
+          "uk": "Базове навантаження за останні 24 години",
+          "zh-cn": "最近 24 小时的基础负荷"
+        },
+        "type": "number",
+        "role": "value.power.consumed",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "W"
+      },
+      "native": {}
+    },
+    {
+      "_id": "summary.unexplained",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Unexplained power",
+          "de": "Nicht zugeordnete Leistung",
+          "ru": "Нераспределённая мощность",
+          "pt": "Potência não atribuída",
+          "nl": "Niet toegewezen vermogen",
+          "fr": "Puissance non attribuée",
+          "it": "Potenza non attribuita",
+          "es": "Potencia sin asignar",
+          "pl": "Moc nieprzypisana",
+          "uk": "Нерозподілена потужність",
+          "zh-cn": "未归属的功率"
+        },
+        "type": "number",
+        "role": "value.power.consumed",
+        "read": true,
+        "write": false,
+        "def": 0,
+        "unit": "W"
+      },
+      "native": {}
+    },
+    {
+      "_id": "learning",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Learning",
+          "de": "Lernen",
+          "ru": "Обучение",
+          "pt": "Aprendizagem",
+          "nl": "Leren",
+          "fr": "Apprentissage",
+          "it": "Apprendimento",
+          "es": "Aprendizaje",
+          "pl": "Uczenie",
+          "uk": "Навчання",
+          "zh-cn": "学习"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "learning.candidates",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Candidates waiting for a name",
+          "de": "Kandidaten, die auf einen Namen warten",
+          "ru": "Кандидаты, ожидающие имени",
+          "pt": "Candidatos à espera de um nome",
+          "nl": "Kandidaten die op een naam wachten",
+          "fr": "Candidats en attente d'un nom",
+          "it": "Candidati in attesa di un nome",
+          "es": "Candidatos a la espera de un nombre",
+          "pl": "Kandydaci czekający na nazwę",
+          "uk": "Кандидати, що очікують на назву",
+          "zh-cn": "等待命名的候选设备"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "teaching",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Teaching",
+          "de": "Anlernen",
+          "ru": "Обучение устройству",
+          "pt": "Ensinar",
+          "nl": "Inleren",
+          "fr": "Apprentissage dirigé",
+          "it": "Addestramento",
+          "es": "Enseñar",
+          "pl": "Nauka urządzenia",
+          "uk": "Навчання пристрою",
+          "zh-cn": "示教"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "teaching.name",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Name of the consumer to teach",
+          "de": "Name des Verbrauchers, der angelernt wird",
+          "ru": "Имя обучаемого потребителя",
+          "pt": "Nome do consumidor a ensinar",
+          "nl": "Naam van de in te leren verbruiker",
+          "fr": "Nom de l'appareil à apprendre",
+          "it": "Nome del consumatore da insegnare",
+          "es": "Nombre del consumidor a enseñar",
+          "pl": "Nazwa uczonego odbiornika",
+          "uk": "Назва споживача для навчання",
+          "zh-cn": "要示教的用电设备名称"
+        },
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "teaching.active",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Recording: start with true, stop with false",
+          "de": "Aufnahme: Start mit true, Ende mit false",
+          "ru": "Запись: true для начала, false для завершения",
+          "pt": "Gravação: iniciar com true, terminar com false",
+          "nl": "Opname: start met true, stop met false",
+          "fr": "Enregistrement : true pour démarrer, false pour arrêter",
+          "it": "Registrazione: avvio con true, fine con false",
+          "es": "Grabación: iniciar con true, terminar con false",
+          "pl": "Nagrywanie: start przez true, koniec przez false",
+          "uk": "Запис: true для початку, false для завершення",
+          "zh-cn": "记录：true 开始，false 停止"
+        },
+        "type": "boolean",
+        "role": "switch",
+        "read": true,
+        "write": true,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "teaching.result",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Result of teaching",
+          "de": "Ergebnis des Anlernens",
+          "ru": "Результат обучения",
+          "pt": "Resultado do ensino",
+          "nl": "Resultaat van het inleren",
+          "fr": "Résultat de l'apprentissage",
+          "it": "Risultato dell'addestramento",
+          "es": "Resultado de la enseñanza",
+          "pl": "Wynik nauki",
+          "uk": "Результат навчання",
+          "zh-cn": "示教结果"
+        },
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "devices",
+      "type": "folder",
+      "common": {
+        "name": {
+          "en": "Recognized devices",
+          "de": "Erkannte Geräte",
+          "ru": "Распознанные устройства",
+          "pt": "Aparelhos reconhecidos",
+          "nl": "Herkende apparaten",
+          "fr": "Appareils reconnus",
+          "it": "Dispositivi riconosciuti",
+          "es": "Aparatos reconocidos",
+          "pl": "Rozpoznane urządzenia",
+          "uk": "Розпізнані пристрої",
+          "zh-cn": "已识别的设备"
+        }
+      },
+      "native": {}
+    }
+  ]
 }

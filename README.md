@@ -86,14 +86,13 @@ sendTo('powerprint.0', 'getEnergy', { source: 'kettle', period: 'month' }, answe
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 0.1.0 (2027-01-01)
 * (bluefox) initial release
 
 ## License
 MIT License
 
-Copyright (c) 2026 bluefox <dogafox@gmail.com>
+Copyright (c) 2026-2027 bluefox <dogafox@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

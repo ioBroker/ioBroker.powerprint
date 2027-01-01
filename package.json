@@ -1,6 +1,6 @@
 {
   "name": "iobroker.powerprint",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Recognizes single consumers in the total power of the house and estimates their energy, without a meter for each device",
   "author": {
     "name": "bluefox",
